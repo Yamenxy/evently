@@ -1,3 +1,35 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+build/
+/.gradle/
+/.idea/
+/.vscode/
+pubspec.lock
+
+# Android
+/android/.gradle/
+/android/app/google-services.json
+
+# iOS
+Pods/
+Runner/GeneratedPluginRegistrant.*
+
+# Files
+*.log
+*.tmp
+*.mp4
+*.rar
+*.zip
+*.7z
+*.exe
+*.dll
+
+# macOS
+.DS_Store
 # Miscellaneous
 *.class
 *.log
